@@ -26,7 +26,7 @@ use Paymenter\Extensions\Others\BloxentTrials\Models\Take;
 #[ExtensionMeta(
     name: 'Trials',
     description: 'Let people try a server before they pay, or give away small ones that are renewed by hand.',
-    version: '1.0.0',
+    version: '1.0.1',
     author: 'Bloxent by Zrzur',
     url: 'https://github.com/bloxent/paymenter-trials',
     icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSI1MyIgeT0iNiIgd2lkdGg9IjIyIiBoZWlnaHQ9IjE2IiByeD0iNiIgZmlsbD0iIzU3NTE5OSIvPjxnIHRyYW5zZm9ybT0icm90YXRlKDQ1IDY0IDcwKSI+PHJlY3QgeD0iNTciIHk9IjgiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxOCIgcng9IjYiIGZpbGw9IiM1NzUxOTkiLz48L2c+PGNpcmNsZSBjeD0iNjQiIGN5PSI3MCIgcj0iNDgiIGZpbGw9IiM4RTg3RTAiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjcwIiByPSIzNCIgZmlsbD0iI0VBRTZGQyIvPjxwYXRoIGQ9Ik02NCA3MFY0MmEyOCAyOCAwIDAgMSAyNC4yNTAgNDJaIiBmaWxsPSIjRjJBQjYyIi8+PGNpcmNsZSBjeD0iNjQiIGN5PSI3MCIgcj0iNiIgZmlsbD0iIzU3NTE5OSIvPjwvc3ZnPg==',
